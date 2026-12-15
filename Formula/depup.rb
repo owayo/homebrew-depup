@@ -5,21 +5,21 @@ class Depup < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/owayo/depup/releases/download/v26.12.105/depup-aarch64-apple-darwin.tar.gz"
-      sha256 "6a19154107e19d7b6dbb26feaece869b6943f4d5c725ecde0dafdf678a7bc883"
+      url "https://github.com/owayo/depup/releases/download/v26.12.106/depup-aarch64-apple-darwin.tar.gz"
+      sha256 "f91058457f61fc5f5974e7d87280f57d8ab1f47672b6a5bc3d0361805d9b7842"
     else
-      url "https://github.com/owayo/depup/releases/download/v26.12.105/depup-x86_64-apple-darwin.tar.gz"
-      sha256 "6813e9b6c2b13ed14001285a49e477d9aebcfc3d9b51d60aab9d7aeb9b530422"
+      url "https://github.com/owayo/depup/releases/download/v26.12.106/depup-x86_64-apple-darwin.tar.gz"
+      sha256 "51052ac68a3f648fe937366df8262916c9372543b026cc53f1bbf22f8ec8dd52"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/owayo/depup/releases/download/v26.12.105/depup-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "23a8d120274bf7b9f1600285e4e0a94077ca00365476d5e9f97ad364af70a26c"
+      url "https://github.com/owayo/depup/releases/download/v26.12.106/depup-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "613489708d9ab31eb4cbc36e5c8672675025fa3528375ec8bfa80742c49d82b1"
     else
-      url "https://github.com/owayo/depup/releases/download/v26.12.105/depup-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "23f4c8253288866006aec6004fc06e1c8f6873248a3d2533b20023f7662c78ba"
+      url "https://github.com/owayo/depup/releases/download/v26.12.106/depup-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2e13b8b910bfd10daa1f22ea93dd3645aafeb4c10fac40794d6cf17fb956f597"
     end
   end
 
